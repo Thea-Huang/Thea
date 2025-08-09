@@ -1,0 +1,12 @@
+.con{
+    margin: 30px 100px;
+    font-size: 18px;
+    color: #132144;
+}
+
+.con span{
+    font-weight: 900;
+    font-size: 24px;
+    font-family: 黑体;
+    color: #132144;
+}

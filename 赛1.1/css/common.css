@@ -1,0 +1,189 @@
+/* 版心 */
+.wrapper{
+    width: 1240px;
+    margin: 0 auto;
+}
+
+/* 快捷导航 */
+.shortcut{
+    height: 52px;
+    background-color: #112041;
+}
+.shortcut .start{
+    height: 52px;
+    padding: 10px;
+    /* background-color: #a4ef47; */
+}
+.shortcut .start ul{
+    float: right;
+    
+}
+.shortcut .start li{
+    float: left;
+    line-height: 52px; 
+}
+.shortcut .start a{
+    padding: 0 16px;
+    
+    border-right:1px solid #666;
+    font-size: 14px;
+    color: #E5E7F4;
+}
+.shortcut .start a span {
+    display: inline-block;
+    margin-right: 8px;
+    width: 11px;
+    height: 16px;
+    background-image: url(../images/sprites.png);
+    background-position: -160px -70px;
+    vertical-align: middle;
+}
+.shortcut .start li:last-child a{
+    border: 0;
+}
+
+/* 头部 */
+.header{
+    margin:30px auto ;
+    height: 70px;
+    
+    /* background-color: pink; */
+}
+.header .logo{
+    float: left;
+    width: 263px;
+    height: 70px;
+    /* background-color: #5796c7; */
+}
+.logo h1{
+    width: 263px;
+    height: 70px;
+    font-size: 0;
+
+}
+.logo h1 a{
+    display: block;
+    width: 263px;
+    height: 70px;
+    background-image: url(../images/logo.jpg);
+    background-size:contain;
+}
+.logo{
+    border: 0;
+}
+.header .nav{
+    float: left;
+    margin-left: 40px;
+    height: 70px;
+    /* background-color: #5796c7; */
+}
+.nav li{
+    float: left;
+    margin-left: 48px;
+    line-height: 70px;
+    font-size: 20px;
+    
+}
+.nav li a{
+    padding: 7px 0;
+    color:#0D1933;
+    transition: background-img
+}
+.nav li a:hover{
+    color: #3b6ab6;
+    border-bottom: 1px solid #3b6ab6;
+}
+.header .search{
+    position: relative;
+    float: right;
+    margin-left: 34px;
+    margin-right: 30px;
+    margin-top: 24px;
+    width: 172px;
+    height: 30px;
+    /* background-color: #c757af; */
+    border-bottom: 2px solid #E5E7F4;
+}
+.search input{
+    padding-left: 30px;
+    width: 140px;
+    height: 28px;
+}
+.search input::placeholder{
+    font-size: 14px;
+    color: #ccc;
+}
+.search span{
+    position: absolute;
+    left: 4px;
+    top: 3px;
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    /* background-color: #a75858; */
+    background-image: url(../images/sprites.png);
+    background-position: -80px -70px;
+}
+
+/* 版权 */
+.footer{
+    height: 342px;
+    background-color: #112041;
+}
+.footer .wrapper{
+    width: 1393px;
+}
+.footer .top{
+    padding-top: 59px;
+    padding-left: 135px;
+    height: 175px;
+    border-bottom: 3px solid #666;
+}
+.footer .top li{
+    position: relative;
+    
+    float: left;
+    margin-right: 290px;
+    width: 195px;
+    height: 58px;
+    /* background-color: #27ba9b; */
+    line-height: 58px;
+}
+.footer .top li:last-child{
+    margin-right: 0;
+}
+.footer .top li::before{
+    /* display: inline-block; */
+    position: absolute;
+    left: 0;
+    top: 0;
+    content:'';
+    width: 58px;
+    height: 58px;
+    background-image: url(../images/sprites.png);
+    vertical-align: middle;
+}
+.footer .top li span{
+    margin-left: 77px;
+    font-size: 28px;
+    color: #fff;
+}
+.footer .top li:nth-child(2)::before{
+    background-position: -65px 0;
+}
+.footer .top li:nth-child(3)::before{
+    background-position: -130px 0;
+}
+.footer .bottom{
+    padding-top: 40px;
+    font-size: 14px;
+    color: #999;
+    text-align: center;
+}
+.footer .bottom a{
+    font-size: 14px;
+    color: #999;
+}
+.footer .bottom p{
+    margin-bottom: 20px;
+}

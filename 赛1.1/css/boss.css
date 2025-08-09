@@ -1,0 +1,33 @@
+.con{
+    margin-left: 150px;
+    margin-bottom: 50px;
+    margin-top: 50px;
+}
+.pr img{
+    width: 500px;
+}
+.pp{
+    margin-left: 150px;
+    margin-bottom: 50px;
+}
+.ww{
+    margin-right: 100px;
+    padding: 30px 10px 10px;
+    display: inline;
+    float: right;
+    /* background-color: #1dcaaa; */
+    border: 1px solid #DB943D;
+    width: 600px;
+    height: 800px;
+    font-size: 40px;
+    line-height: 4;
+    font-family: 宋体;
+    font-weight: 600;
+    color: #DB943D;
+    border-radius: 20px;
+}
+.ww span{
+    font-weight: 800;
+    font-family: 楷书;
+    font-size: 45px;
+}

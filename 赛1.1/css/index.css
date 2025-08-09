@@ -1,0 +1,303 @@
+/* banner */
+.banner{
+    height: 500px;
+    background-color: #f5f5f5;
+}
+.banner .wrapper{
+    position: relative;
+    height: 500px;
+    background-color: palegreen;
+}
+.banner .aside{
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 250px;
+    height: 500px;
+    background-color: rgba(0,0,0,0.8);
+}
+.banner .aside li {
+    height: 50px;
+    line-height: 50px;
+}
+.banner .aside a{
+    position: relative;
+    white-space: nowrap;
+    padding-left: 36px;
+    padding-right: 19px;
+    display: block;
+    height: 50px;
+    /* background-color: cadetblue; */
+    color: #fff; 
+}
+.banner .aside .z,
+.banner .aside .q,
+.banner .aside .w,
+.banner .aside .x{
+    position: absolute;
+    display: none;
+    overflow: hidden;
+    color: #fff;
+    line-height: 50px;
+    height: 50px;
+    white-space: nowrap;
+    transition: opacity 0.3s ease;
+}
+.banner .aside a span{
+    white-space: nowrap;
+    margin-left: 15px;
+    font-size: 14px;
+}
+.banner .aside a:hover{
+    background-color: #3b6ab6;
+}
+.banner .aside a:hover .z,
+.banner .aside a:hover .w,
+.banner .aside a:hover .q,
+.banner .aside a:hover .x{
+    padding-left: 20px;
+    padding-right: 20px;
+    display: inline-flex;
+    width: auto;
+    height: 50px;
+    background-color: #3b6ab6;
+}
+.banner .aside a::after{
+    position: absolute;
+    right: 19px;
+    top: 19px;
+    content: '';
+    width: 6px;
+    height: 11px;
+    background-image: url(../images/sprites.png);
+    background-position: -80px -110px;
+    /* background-color: #edf; */
+}
+.prev
+,.next{
+    position: absolute;
+    top: 228px;
+    width: 45px;
+    height: 45px;
+    background-color: rgba(0,0,0,0.2);
+    background-image: url(../images/sprites.png);
+    border-radius: 50%;
+}
+.prev{
+    left: 260px;
+    background-position: 15px -60px;
+}
+.next{
+    right: 10px;
+    background-position: -23px -60px;
+}
+.banner ol{
+    position: absolute;
+    left: 680px;
+    bottom: 30px;
+    height: 10px;
+    width: 200px;
+    /* background-color: aquamarine; */
+}
+.banner ol li{
+    float: left;
+    margin-right: 24px;
+    width: 10px;
+    height: 10px;
+    background-color: rgba(255,255,255,0.43);
+    border-radius: 50%;
+    cursor: pointer;
+}
+.banner ol .current{
+    background-color: #fff;
+}
+
+/* 初会篇... */
+
+.aa .hd,
+.bb .hd,
+.cc .hd,
+.dd .hd,
+.ee .hd,
+.ff .hd{
+    height: 114px;
+    width: 350px;
+    /* background-color: palegreen; */
+    line-height: 114px;
+}
+.aa .hd h2,
+.bb .hd h2,
+.cc .hd h2,
+.dd .hd h2,
+.ee .hd h2,
+.ff .hd h2{
+    float: left;
+    font-size: 29px;
+    font-weight: 400;
+    height: 114px;
+}
+
+.aa .hd a,
+.bb .hd a,
+.cc .hd a,
+.dd .hd a,
+.ee .hd a,
+.ff .hd a{
+    float: right;
+    margin-left: 20px;
+    color: #999;
+    font-size: 16px;
+}
+.aa .bd,
+.bb .bd,
+
+.dd .bd,
+.ee .bd,
+.ff .bd{
+    margin-bottom: 20px;
+    
+}
+.aa .bd a,
+.bb .bd a,
+
+.dd .bd a,
+.ee .bd a,
+.ff .bd a{
+    float: left;
+}
+.aa .bd img,
+.bb .bd img,
+.cc .bd img,
+.dd .bd img,
+.ee .bd img,
+.ff .bd img{
+    height: 610px;
+}
+.bb,.dd,.ff{
+    margin-top: 50px;
+    background-color: #f5f5f5;
+    height: 725px;   
+}
+
+.aa .bd .pic{
+    display: inline;
+    margin-right: 50px;
+}
+.aa .bd .words{
+    display: inline;
+    line-height: 40px;
+    font-size: 20px;
+    font-weight: 600;
+}
+.aa .bd .words span{
+    font-size: 24px;
+    color: #3b6ab6;
+    font-family: 楷书;
+}
+.aa .bd p{
+    display: block;
+    width: 1000px;
+}
+.cc .bd a{
+    margin-right: 30px;
+}
+.dd .bd a{
+    margin-right: 30px;
+}
+
+.ee .right-list,
+.ff .right-list{
+    position: relative;
+    top: -600px;
+    left: -50px;
+    float: right;
+    display:inline;
+    width: 800px;
+    height: 500px;
+    background-color: rgba(255,190,134,0.3);
+    border-radius: 15px;  
+}
+.ee .right-list li,
+.ff .right-list li,
+.cc .right-list li{
+    margin: 30px;
+    
+    font-size: 20px;
+    font-weight: 700;
+}
+.ee .right-list li{
+    line-height: 80px;
+}
+.ee .right-list li a{
+    margin: 30px; 
+    line-height: 80px;
+    font-size: 24px;
+}
+.ee,.cc{
+    padding: 20px;
+}
+.ee .right-list a,
+.ff .right-list a,
+.cc .right-list a{
+    text-decoration: underline;
+}
+.cc .right-list li a{
+    line-height: 25px;
+}
+.cc .right-list li{
+    font-size: 22px;
+}
+.cc .right-list{
+    position: relative;
+    top: -600px;
+    left: -50px;
+    float: right;
+    
+    width: 400px;
+    height: 600px;
+    background-color: rgba(255,190,134,0.3);
+    border-radius: 15px;  
+}
+.cc{
+    height: 800px;
+    position: relative;
+    top: -2px;
+}
+.cc .bd{
+    line-height: 0;
+}
+.dd .bd .ph{
+    position: absolute;
+}
+.ff .right-list{
+    padding-top: 60px;
+    background-color: rgba(14, 32, 100, 0.8);
+    color: #CBEAFF;
+    line-height: 100px;
+    
+}
+.ff .right-list a{
+    color: #CBEAFF;
+}
+.ff .right-list li a{
+    margin: 30px; 
+    line-height: 100px;
+    font-size: 29px;
+}
+.footer .top{
+    position: relative;
+    /* overflow-x: hidden; */
+    margin: 0;
+    width: auto;
+    top: -450px;
+    border: none;
+}
+.footer .bottom{
+    padding: 0;
+    margin: 0;
+    overflow-x: hidden;
+    position: relative;
+    width: auto;
+    left: 400px;
+    /* border-top: 1px solid #999; */
+}
